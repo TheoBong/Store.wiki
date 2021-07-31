@@ -22,7 +22,7 @@ The plugin uses PayPal's Java API to connect with PayPal's REST API.
 2. They click [CHECKOUT] button in chat, which will send them to a PayPal checkout link. It will also give them a [EXPIRY] and [CANCEL] button in chat. Default expiry is 1 hour.
 3. The plugin will automatically check every 5 minutes (configurable) ​if the its paid OR its expired/cancelled.
 4. If its paid before the expiry time, it will execute the commands in the config (IE: /pex addrank {player} VIP). If its not paid before the expiry time or its cancelled, it will be deleted and won't be checked anymore. If they pay a deleted transaction, it won't ever be captured, meaning the money will be pending (they can get their money back easily).
-5. It will log that successful transaction so it can be looked up at any time by an admin.
+5. It will log successful transactions so they can be looked up at any time by an admin.
 
 # **Setup Process**
 1. Register a PayPal business account at https://www.paypal.com/us/business/
